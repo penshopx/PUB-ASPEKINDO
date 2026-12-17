@@ -1,0 +1,6017 @@
+{
+  "apiCalls": 0,
+  "scope": "evidence-coverage-not-AI-answer-quality",
+  "cases": [
+    {
+      "code": "BG001",
+      "source": "KB09",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG001",
+      "source": "KB09",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG001",
+      "source": "KB09",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG001",
+      "source": "KB09",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        39,
+        40
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BG001",
+      "source": "KB09",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 34,
+      "receivedPages": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG002",
+      "source": "KB09",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG002",
+      "source": "KB09",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG002",
+      "source": "KB09",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG002",
+      "source": "KB09",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        39,
+        40
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BG002",
+      "source": "KB09",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 34,
+      "receivedPages": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG003",
+      "source": "KB09",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG003",
+      "source": "KB09",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG003",
+      "source": "KB09",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG003",
+      "source": "KB09",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        39,
+        40
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BG003",
+      "source": "KB09",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 34,
+      "receivedPages": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG004",
+      "source": "KB09",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG004",
+      "source": "KB09",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG004",
+      "source": "KB09",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG004",
+      "source": "KB09",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        39,
+        40
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BG004",
+      "source": "KB09",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 34,
+      "receivedPages": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG005",
+      "source": "KB09",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG005",
+      "source": "KB09",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG005",
+      "source": "KB09",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG005",
+      "source": "KB09",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        39,
+        40
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BG005",
+      "source": "KB09",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 34,
+      "receivedPages": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG006",
+      "source": "KB09",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG006",
+      "source": "KB09",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG006",
+      "source": "KB09",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG006",
+      "source": "KB09",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        39,
+        40
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BG006",
+      "source": "KB09",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 34,
+      "receivedPages": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG007",
+      "source": "KB09",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG007",
+      "source": "KB09",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG007",
+      "source": "KB09",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG007",
+      "source": "KB09",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        39,
+        40
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BG007",
+      "source": "KB09",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 34,
+      "receivedPages": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG008",
+      "source": "KB09",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG008",
+      "source": "KB09",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG008",
+      "source": "KB09",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG008",
+      "source": "KB09",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        39,
+        40
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BG008",
+      "source": "KB09",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 34,
+      "receivedPages": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG009",
+      "source": "KB09",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG009",
+      "source": "KB09",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG009",
+      "source": "KB09",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BG009",
+      "source": "KB09",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        30,
+        39,
+        40
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BG009",
+      "source": "KB09",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 34,
+      "receivedPages": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS001",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS001",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS001",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS001",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        33,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS001",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS002",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS002",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS002",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS002",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        33,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS002",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS003",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS003",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS003",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS003",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        33,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS003",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS004",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS004",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS004",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS004",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        33,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS004",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS005",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS005",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS005",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS005",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        33,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS005",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS006",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS006",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS006",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS006",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        33,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS006",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS007",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS007",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS007",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS007",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        33,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS007",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS008",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS008",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS008",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS008",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        33,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS008",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS009",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS009",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS009",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS009",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        34,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS009",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS010",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS010",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS010",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS010",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        34,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS010",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS011",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS011",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS011",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS011",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        35,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS011",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS012",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS012",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS012",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS012",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        35,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS012",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS013",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS013",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS013",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS013",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        36,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS013",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS014",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS014",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS014",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS014",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        36,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS014",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS015",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS015",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS015",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        29,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS015",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        36,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS015",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS016",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS016",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS016",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        29,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS016",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        37,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS016",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS017",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS017",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS017",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        29,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS017",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        37,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS017",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS018",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS018",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS018",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        29,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS018",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        37,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS018",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS019",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS019",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS019",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        29,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS019",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        38,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS019",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS020",
+      "source": "KB10",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        46,
+        47
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS020",
+      "source": "KB10",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        45,
+        46
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "BS020",
+      "source": "KB10",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        47
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS020",
+      "source": "KB10",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32,
+        38,
+        47,
+        48
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "BS020",
+      "source": "KB10",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 43,
+      "receivedPages": [
+        43,
+        44,
+        45
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN001",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN001",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN001",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN001",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN001",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN002",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN002",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN002",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN002",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN002",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN003",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN003",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN003",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN003",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN003",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN004",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN004",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN004",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN004",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN004",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN005",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN005",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN005",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN005",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN005",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN006",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN006",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN006",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN006",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN006",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN007",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN007",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN007",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN007",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN007",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN008",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN008",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN008",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN008",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN008",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN010",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN010",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN010",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN010",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN010",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN011",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN011",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN011",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN011",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN011",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN012",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN012",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN012",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN012",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN012",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN013",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN013",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN013",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN013",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN013",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN014",
+      "source": "KB11",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN014",
+      "source": "KB11",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        38,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN014",
+      "source": "KB11",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "IN014",
+      "source": "KB11",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        41,
+        42
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "IN014",
+      "source": "KB11",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 36,
+      "receivedPages": [
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK001",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK001",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK001",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK001",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        40,
+        41
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK001",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK002",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK002",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK002",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK002",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK002",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK003",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK003",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK003",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK003",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK003",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK004",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK004",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK004",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK004",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK004",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK005",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK005",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK005",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK005",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        40,
+        41
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK005",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK006",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK006",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK006",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK006",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        40,
+        41
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK006",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK007",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK007",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK007",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK007",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK007",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK008",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK008",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK008",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK008",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        40,
+        41
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK008",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK009",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK009",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK009",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK009",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        40,
+        41
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK009",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK010",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK010",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK010",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        40
+      ],
+      "partialSections": [
+        "3.3"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK010",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        40,
+        41
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK010",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK011",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK011",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK011",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK011",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK011",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK012",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK012",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK012",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK012",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        40,
+        41
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK012",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK013",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK013",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK013",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK013",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        40,
+        41
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK013",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK014",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK014",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK014",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK014",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK014",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK015",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK015",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK015",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK015",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        40,
+        41
+      ],
+      "partialSections": [
+        "3.4"
+      ],
+      "passed": true
+    },
+    {
+      "code": "KK015",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK016",
+      "source": "KB12",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        39,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK016",
+      "source": "KB12",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK016",
+      "source": "KB12",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        40
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK016",
+      "source": "KB12",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 28,
+      "receivedPages": [
+        28,
+        29,
+        30,
+        31,
+        40,
+        41
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KK016",
+      "source": "KB12",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 35,
+      "receivedPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP001",
+      "source": "KB13",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP001",
+      "source": "KB13",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 22,
+      "receivedPages": [
+        22,
+        23,
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP001",
+      "source": "KB13",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP001",
+      "source": "KB13",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 25,
+      "receivedPages": [
+        25,
+        26,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP001",
+      "source": "KB13",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP002",
+      "source": "KB13",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP002",
+      "source": "KB13",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 22,
+      "receivedPages": [
+        22,
+        23,
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP002",
+      "source": "KB13",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP002",
+      "source": "KB13",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 25,
+      "receivedPages": [
+        25,
+        26,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "KP002",
+      "source": "KB13",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PA001",
+      "source": "KB14",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PA001",
+      "source": "KB14",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 22,
+      "receivedPages": [
+        22,
+        23,
+        32,
+        33
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PA001",
+      "source": "KB14",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PA001",
+      "source": "KB14",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 25,
+      "receivedPages": [
+        25,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PA001",
+      "source": "KB14",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 30,
+      "receivedPages": [
+        30,
+        31,
+        32
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB001",
+      "source": "KB16",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB001",
+      "source": "KB16",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB001",
+      "source": "KB16",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        26,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB001",
+      "source": "KB16",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB001",
+      "source": "KB16",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 32,
+      "receivedPages": [
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB003",
+      "source": "KB16",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB003",
+      "source": "KB16",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB003",
+      "source": "KB16",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        26,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB003",
+      "source": "KB16",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB003",
+      "source": "KB16",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 32,
+      "receivedPages": [
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB004",
+      "source": "KB16",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB004",
+      "source": "KB16",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB004",
+      "source": "KB16",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        26,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB004",
+      "source": "KB16",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB004",
+      "source": "KB16",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 32,
+      "receivedPages": [
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB005",
+      "source": "KB16",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB005",
+      "source": "KB16",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB005",
+      "source": "KB16",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        26,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB005",
+      "source": "KB16",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB005",
+      "source": "KB16",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 32,
+      "receivedPages": [
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB007",
+      "source": "KB16",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB007",
+      "source": "KB16",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB007",
+      "source": "KB16",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        26,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB007",
+      "source": "KB16",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB007",
+      "source": "KB16",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 32,
+      "receivedPages": [
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB009",
+      "source": "KB16",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB009",
+      "source": "KB16",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB009",
+      "source": "KB16",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        26,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB009",
+      "source": "KB16",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB009",
+      "source": "KB16",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 32,
+      "receivedPages": [
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB010",
+      "source": "KB16",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB010",
+      "source": "KB16",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB010",
+      "source": "KB16",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        26,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB010",
+      "source": "KB16",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB010",
+      "source": "KB16",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 32,
+      "receivedPages": [
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB011",
+      "source": "KB16",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB011",
+      "source": "KB16",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB011",
+      "source": "KB16",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        25,
+        26,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB011",
+      "source": "KB16",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PB011",
+      "source": "KB16",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 32,
+      "receivedPages": [
+        32,
+        33,
+        34
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL001",
+      "source": "KB15",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL001",
+      "source": "KB15",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL001",
+      "source": "KB15",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL001",
+      "source": "KB15",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL001",
+      "source": "KB15",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 33,
+      "receivedPages": [
+        33,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL002",
+      "source": "KB15",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL002",
+      "source": "KB15",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL002",
+      "source": "KB15",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL002",
+      "source": "KB15",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL002",
+      "source": "KB15",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 33,
+      "receivedPages": [
+        33,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL003",
+      "source": "KB15",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL003",
+      "source": "KB15",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL003",
+      "source": "KB15",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL003",
+      "source": "KB15",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL003",
+      "source": "KB15",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 33,
+      "receivedPages": [
+        33,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL004",
+      "source": "KB15",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL004",
+      "source": "KB15",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL004",
+      "source": "KB15",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL004",
+      "source": "KB15",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL004",
+      "source": "KB15",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 33,
+      "receivedPages": [
+        33,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL005",
+      "source": "KB15",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL005",
+      "source": "KB15",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL005",
+      "source": "KB15",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL005",
+      "source": "KB15",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL005",
+      "source": "KB15",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 33,
+      "receivedPages": [
+        33,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL006",
+      "source": "KB15",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL006",
+      "source": "KB15",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL006",
+      "source": "KB15",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL006",
+      "source": "KB15",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL006",
+      "source": "KB15",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 33,
+      "receivedPages": [
+        33,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL007",
+      "source": "KB15",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL007",
+      "source": "KB15",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL007",
+      "source": "KB15",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL007",
+      "source": "KB15",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL007",
+      "source": "KB15",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 33,
+      "receivedPages": [
+        33,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL008",
+      "source": "KB15",
+      "topic": "keuangan",
+      "clause": "3.2",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        24,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL008",
+      "source": "KB15",
+      "topic": "penjualan",
+      "clause": "3.1",
+      "expectedPage": 23,
+      "receivedPages": [
+        23,
+        35,
+        36,
+        37
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL008",
+      "source": "KB15",
+      "topic": "tenaga",
+      "clause": "3.3",
+      "expectedPage": 24,
+      "receivedPages": [
+        24,
+        25,
+        26,
+        37,
+        38
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL008",
+      "source": "KB15",
+      "topic": "peralatan",
+      "clause": "3.4",
+      "expectedPage": 26,
+      "receivedPages": [
+        26,
+        27,
+        28,
+        29,
+        38,
+        39
+      ],
+      "partialSections": [],
+      "passed": true
+    },
+    {
+      "code": "PL008",
+      "source": "KB15",
+      "topic": "administrasi",
+      "clause": "5.1.1",
+      "expectedPage": 33,
+      "receivedPages": [
+        33,
+        34,
+        35
+      ],
+      "partialSections": [],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: routing-smoke.spec.mjs >> halaman khusus super-admin dengan sesi tiruan >> RPC super-admin macet saat /admin/akses terbuka ditutup oleh batas waktu fetch asli
+- Location: tests/routing-smoke.spec.mjs:2682:5
+
+# Error details
+
+```
+Error: clock.pauseAt: Error: Cannot fast-forward to the past
+    at ClockController._innerFastForwardTo (<anonymous>:202:13)
+    at ClockController.pauseAt (<anonymous>:133:16)
+    at async <anonymous>:337:30
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - img "PUB ASPEKINDO" [ref=e11] [cursor=pointer]
+        - paragraph [ref=e12]: PUB ASPEKINDO
+      - list [ref=e16]:
+        - listitem [ref=e17]:
+          - link "Dashboard" [ref=e18] [cursor=pointer]:
+            - /url: /dashboard
+        - listitem [ref=e26]:
+          - button "Data Operasional" [ref=e27] [cursor=pointer]
+        - listitem [ref=e35]:
+          - button "Analisa & Penilaian" [ref=e36] [cursor=pointer]
+        - listitem [ref=e43]:
+          - button "Kompetensi & Pembelajaran" [ref=e44] [cursor=pointer]
+        - listitem [ref=e52]:
+          - button "Komunitas & Bisnis" [ref=e53] [cursor=pointer]
+        - listitem [ref=e61]:
+          - link "Pusat Bantuan" [ref=e62] [cursor=pointer]:
+            - /url: /bantuan#mulai
+        - listitem [ref=e67]:
+          - link "Notifikasi" [ref=e68] [cursor=pointer]:
+            - /url: /notifications
+        - listitem [ref=e73]:
+          - link "Profil Saya" [ref=e74] [cursor=pointer]:
+            - /url: /profile
+        - listitem [ref=e80]:
+          - button "Admin Panel" [expanded] [ref=e81] [cursor=pointer]
+          - list [ref=e88]:
+            - listitem [ref=e89]:
+              - link "Corporate Dashboard" [ref=e90] [cursor=pointer]:
+                - /url: /corporate
+            - listitem [ref=e96]:
+              - link "Pusat Informasi" [ref=e97] [cursor=pointer]:
+                - /url: /admin/informasi
+            - listitem [ref=e102]:
+              - link "Agenda ASPEKINDO" [ref=e103] [cursor=pointer]:
+                - /url: /admin/aspekindo-agenda
+            - listitem [ref=e107]:
+              - link "Operasi Kegiatan PUB" [ref=e108] [cursor=pointer]:
+                - /url: /admin/aspekindo-lms
+            - listitem [ref=e112]:
+              - link "Authoring LMS ASPEKINDO" [ref=e113] [cursor=pointer]:
+                - /url: /admin/aspekindo-lms/kursus
+            - listitem [ref=e117]:
+              - link "Kelola LMS ASPEKINDO" [ref=e118] [cursor=pointer]:
+                - /url: /admin/lms-aspekindo
+            - listitem [ref=e123]:
+              - link "Operasi Program & Peserta" [ref=e124] [cursor=pointer]:
+                - /url: /admin/program-kegiatan
+            - listitem [ref=e128]:
+              - link "Verifikasi PANCEK" [ref=e129] [cursor=pointer]:
+                - /url: /admin/pancek
+            - listitem [ref=e133]:
+              - link "Review Inovasi" [ref=e134] [cursor=pointer]:
+                - /url: /admin/inovasi
+            - listitem [ref=e138]:
+              - link "Kelola Marketplace" [ref=e139] [cursor=pointer]:
+                - /url: /admin/marketplace
+            - listitem [ref=e145]:
+              - link "Kelola Pesanan" [ref=e146] [cursor=pointer]:
+                - /url: /admin/pesanan
+            - listitem [ref=e151]:
+              - link "Statistik Penjualan" [ref=e152] [cursor=pointer]:
+                - /url: /admin/statistik
+            - listitem [ref=e156]:
+              - link "Kelola Modul Pembelajaran" [ref=e157] [cursor=pointer]:
+                - /url: /admin/modules
+            - listitem [ref=e162]:
+              - link "Kelola Soal Kuis" [ref=e163] [cursor=pointer]:
+                - /url: /admin/quiz
+            - listitem [ref=e169]:
+              - link "Kelola Pengguna" [ref=e170] [cursor=pointer]:
+                - /url: /admin/users
+            - listitem [ref=e175]:
+              - link "Kelola Sertifikat" [ref=e176] [cursor=pointer]:
+                - /url: /admin/certificates
+            - listitem [ref=e181]:
+              - link "Bank Soal" [ref=e182] [cursor=pointer]:
+                - /url: /admin/questions
+            - listitem [ref=e188]:
+              - link "Konflik Peran" [ref=e189] [cursor=pointer]:
+                - /url: /admin/role-conflicts
+            - listitem [ref=e193]:
+              - link "Rangkuman Platform" [ref=e194] [cursor=pointer]:
+                - /url: /admin/rangkuman
+            - listitem [ref=e198]:
+              - link "Brief Marketing" [ref=e199] [cursor=pointer]:
+                - /url: /admin/marketing-brief
+            - listitem [ref=e204]:
+              - link "Antrean Klinik Konsultasi" [ref=e205] [cursor=pointer]:
+                - /url: /admin/klinik-konsultasi
+            - listitem [ref=e209]:
+              - link "Panel Admin" [ref=e210] [cursor=pointer]:
+                - /url: /admin
+            - listitem [ref=e214]:
+              - link "Kelola Akses Admin" [ref=e215] [cursor=pointer]:
+                - /url: /admin/akses
+            - listitem [ref=e220]:
+              - link "Permintaan Admin" [ref=e221] [cursor=pointer]:
+                - /url: /admin/permintaan
+      - generic [ref=e226]:
+        - generic [ref=e227]:
+          - paragraph [ref=e228]: Anggota Uji
+          - paragraph [ref=e229]: Pemula
+          - paragraph [ref=e234]: Anggota
+        - list [ref=e235]:
+          - listitem [ref=e236]:
+            - button "Keluar" [ref=e237] [cursor=pointer]
+    - generic [ref=e242]:
+      - banner [ref=e243]:
+        - generic [ref=e244]:
+          - button "Toggle Sidebar" [ref=e245] [cursor=pointer]
+          - generic [ref=e247]:
+            - heading "PENGEMBANGAN USAHA BERKELANJUTAN" [level=1] [ref=e248]
+            - paragraph [ref=e249]: (PUB ASPEKINDO)
+        - generic [ref=e250]:
+          - link "Buka panduan untuk fitur ini" [ref=e251] [cursor=pointer]:
+            - /url: /bantuan#mulai
+            - generic [ref=e255]: Panduan fitur ini
+          - button "Buka notifikasi" [ref=e256] [cursor=pointer]
+          - button "Dark mode" [ref=e260] [cursor=pointer]
+      - main [ref=e264]:
+        - generic [ref=e265]:
+          - generic [ref=e267]:
+            - generic [ref=e268]:
+              - generic [ref=e269]: Akses terbatas Super Admin
+              - heading "Kelola Akses Admin" [level=1] [ref=e270]
+              - paragraph [ref=e274]: Berikan akses Admin Operasional kepada akun yang bertugas mengelola kegiatan, LMS, dan data aplikasi.
+            - generic [ref=e275]:
+              - paragraph [ref=e276]: Super Admin utama
+              - paragraph [ref=e277]: penshopx@gmail.com
+          - generic [ref=e278]:
+            - generic [ref=e280]:
+              - paragraph [ref=e281]: Total akun
+              - paragraph [ref=e282]: "1"
+            - generic [ref=e284]:
+              - paragraph [ref=e285]: Admin operasional
+              - paragraph [ref=e286]: "0"
+            - generic [ref=e288]:
+              - paragraph [ref=e289]: Hak super admin
+              - paragraph [ref=e290]: "0"
+          - generic [ref=e291]:
+            - generic [ref=e292]:
+              - generic [ref=e293]:
+                - heading "Akun dan hak akses" [level=3] [ref=e294]
+                - paragraph [ref=e297]: Hanya Super Admin utama yang dapat mengubah role.
+              - textbox "Cari nama, email, atau BUJK..." [ref=e299]
+            - table [ref=e302]:
+              - rowgroup [ref=e303]:
+                - row [ref=e304]:
+                  - columnheader "Akun pengguna" [ref=e305]
+                  - columnheader "Perusahaan" [ref=e306]
+                  - columnheader "Hak akses" [ref=e307]
+                  - columnheader "Aksi" [ref=e308]
+              - rowgroup [ref=e309]:
+                - row [ref=e310]:
+                  - cell [ref=e311]:
+                    - paragraph [ref=e312]: Anggota Uji
+                    - paragraph [ref=e313]: anggota@example.test
+                  - cell "BUJK Uji" [ref=e314]
+                  - cell "Pengguna" [ref=e315]
+                  - cell [ref=e317]:
+                    - button "Jadikan admin" [ref=e318] [cursor=pointer]
+    - generic [ref=e319]:
+      - generic: ❓ Panduan & Cara Pakai aplikasi PUB
+      - button "Panduan & Cara Pakai aplikasi PUB" [ref=e320] [cursor=pointer]
+    - generic [ref=e326]:
+      - generic:
+        - generic:
+          - paragraph: Chatbot LKUT-PUB-LSBUKI
+        - paragraph: Produk asli ASPEKINDO untuk kesiapan data dan dokumen LKUT BUJK.
+      - button "Chatbot LKUT-PUB-LSBUKI" [ref=e327] [cursor=pointer]
+```
